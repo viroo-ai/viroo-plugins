@@ -1,0 +1,43 @@
+{
+  "name": "viroo-plugins",
+  "description": "viroo.ai plugins: AI video ads and short videos inside Claude Code, Cowork, Codex, Cursor and Grok Build",
+  "version": "1.0.0",
+  "owner": {
+    "name": "viroo.ai",
+    "email": "contact@viroo.ai"
+  },
+  "plugins": [
+    {
+      "name": "viroo",
+      "source": "./plugins/viroo",
+      "description": "Make AI video ads and short videos from your assistant: UGC ads with AI creators, new videos in the style of a viral TikTok for your product, product videos from a photo, TikTok/Reels/Shorts and faceless videos, short drama scenes and animated photos. Every video shows its credit price first. After adding, connect viroo and sign in with your viroo.ai account.",
+      "version": "1.0.0",
+      "author": {
+        "name": "viroo.ai",
+        "email": "contact@viroo.ai",
+        "url": "https://viroo.ai"
+      },
+      "repository": "https://github.com/zina26/viroo-plugins",
+      "homepage": "https://viroo.ai/en/ai-assistants",
+      "license": "MIT",
+      "keywords": [
+        "ai-video-generator",
+        "ugc-ads",
+        "ai-ugc-video",
+        "video-ads",
+        "tiktok-ads",
+        "product-video",
+        "ecommerce-video",
+        "viral-video-remake",
+        "ai-spokesperson",
+        "short-form-video",
+        "faceless-video",
+        "text-to-video",
+        "image-to-video",
+        "short-drama",
+        "marketing-video"
+      ],
+      "category": "creative"
+    }
+  ]
+}

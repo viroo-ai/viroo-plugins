@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "viroo": {
+      "type": "http",
+      "url": "https://viroo.ai/api/mcp"
+    }
+  }
+}

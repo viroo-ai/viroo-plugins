@@ -1,0 +1,17 @@
+{
+  "name": "viroo-plugins",
+  "owner": {
+    "name": "viroo.ai",
+    "email": "contact@viroo.ai"
+  },
+  "metadata": {
+    "description": "viroo plugins for Cursor and Grok Build"
+  },
+  "plugins": [
+    {
+      "name": "viroo",
+      "source": "plugins/viroo",
+      "description": "AI video ads, UGC ads and TikTok videos from your editor."
+    }
+  ]
+}

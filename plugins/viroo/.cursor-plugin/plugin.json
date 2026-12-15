@@ -1,0 +1,26 @@
+{
+  "name": "viroo",
+  "displayName": "viroo",
+  "version": "1.0.0",
+  "description": "AI video ads, UGC ads and TikTok videos from your editor.",
+  "author": {
+    "name": "viroo.ai",
+    "email": "contact@viroo.ai",
+    "url": "https://viroo.ai"
+  },
+  "homepage": "https://viroo.ai/en/ai-assistants",
+  "repository": "https://github.com/zina26/viroo-plugins",
+  "license": "MIT",
+  "keywords": [
+    "ai-video-generator",
+    "ugc-ads",
+    "ai-ugc-video",
+    "video-ads",
+    "tiktok-ads",
+    "product-video",
+    "ecommerce-video",
+    "viral-video-remake"
+  ],
+  "category": "productivity",
+  "mcpServers": "./mcp.json"
+}
