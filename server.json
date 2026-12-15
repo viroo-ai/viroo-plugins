@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zina26/viroo",
+  "description": "AI video ads: UGC ads with AI creators, viral video remakes, product videos and TikTok/Reels.",
+  "repository": {
+    "url": "https://github.com/zina26/viroo-plugins",
+    "source": "github",
+    "id": "1497960117"
+  },
+  "version": "1.0.0",
+  "title": "viroo.ai",
+  "websiteUrl": "https://viroo.ai/en/ai-assistants",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://viroo.ai/api/mcp"
+    }
+  ]
+}
