@@ -9,7 +9,7 @@
     "url": "https://viroo.ai"
   },
   "homepage": "https://viroo.ai/en/ai-assistants",
-  "repository": "https://github.com/zina26/viroo-plugins",
+  "repository": "https://github.com/viroo-ai/viroo-plugins",
   "license": "MIT",
   "keywords": [
     "ai-video-generator",
