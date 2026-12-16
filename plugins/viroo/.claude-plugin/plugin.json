@@ -28,5 +28,9 @@
     "marketing-video"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://viroo.ai/en/privacy"
+  "privacyPolicyUrl": "https://viroo.ai/en/privacy",
+  "displayName": "viroo",
+  "termsOfServiceUrl": "https://viroo.ai/en/terms",
+  "supportUrl": "mailto:contact@viroo.ai",
+  "documentationUrl": "https://viroo.ai/en/ai-assistants"
 }
