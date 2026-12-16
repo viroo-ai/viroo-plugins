@@ -20,7 +20,7 @@ Every video shows its credit price first and is only made after you say yes. Fai
 **Claude Code**
 ```
 /plugin marketplace add zina26/viroo-plugins
-/plugin install viroo@viroo-plugins
+/plugin install viroo-video@viroo-plugins
 ```
 Then run `/mcp`, choose `viroo` and sign in.
 

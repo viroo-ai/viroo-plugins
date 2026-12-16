@@ -1,5 +1,5 @@
 {
-  "name": "viroo",
+  "name": "viroo-video",
   "version": "1.0.0",
   "description": "Make AI video ads and short videos from your assistant: UGC ads with AI creators, new videos in the style of a viral TikTok for your product, product videos from a photo, TikTok/Reels/Shorts and faceless videos, short drama scenes and animated photos. Every video shows its credit price first. After adding, connect viroo and sign in with your viroo.ai account.",
   "author": {
@@ -26,5 +26,7 @@
     "image-to-video",
     "short-drama",
     "marketing-video"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://viroo.ai/en/privacy"
 }
